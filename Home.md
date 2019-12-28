@@ -9,13 +9,16 @@
 * LWSwnS.Diagnostic
 * LWSwnS.WebPage (**Optional**)
 ### Sample Modules
+* BasicCommandModule
 * BinaryFileTransmission
 * CodeEmbededPageModule
+* DirectoryModule
 * FileReceiever
 * MarkdownFileModule
 * PowerShellModule
 * SimpleBlogModule
 * SimpleGitViewer
+* WikiModule
 ### Clients and testers
 * LWSwnS.ShellClient
 * Test.CEPTest
